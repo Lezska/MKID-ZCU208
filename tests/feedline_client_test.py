@@ -9,7 +9,13 @@ from mkidgen3.server.captures import CaptureJob, PowerSweepJob, CaptureRequest
 # cap command default 8888
 # cap data 8889
 # cap status 9000
-server_ip = 'mkidrfsoc4x2.physics.ucsb.edu'
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--url', default='localhost', help='Address of the feedline readout server')
+cli_args = parser.parse_args()
+
+server_ip = cli_args.url
 feedline_server = f'tcp://{server_ip}:8888'
 capture_data_server = f'tcp://{server_ip}:8889'
 status_server = f'tcp://{server_ip}:8890'

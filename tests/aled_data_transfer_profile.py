@@ -8,8 +8,13 @@ import numpy as np
 from mkidgen3.util import setup_logging
 setup_logging('feedlineclient')
 
-frsa = FRSClient(url='mkidrfsoc4x2.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
-frsb = FRSClient(url='rfsoc4x2b.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--url', default='localhost', help='Address of the feedline readout server')
+cli_args = parser.parse_args()
+
+frsa = FRSClient(url=cli_args.url, command_port=8888, data_port=8889, status_port=8890)
 
 # Bitstream Config
 bitstream = BitstreamConfig(bitstream='/home/xilinx/gen3_top_final.bit', ignore_version=True)

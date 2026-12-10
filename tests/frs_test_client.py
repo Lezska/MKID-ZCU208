@@ -9,12 +9,16 @@ setup_logging('feedlineclient')
 # ctx = zmq.Context.instance()
 # ctx.linger = 0
 
-frs = 'a'
+import argparse
 
-if frs == 'a':
-    server = FRSClient(url='mkidrfsoc4x2.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
-elif frs == 'b':
-    server = FRSClient(url='rfsoc4x2b.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
+parser = argparse.ArgumentParser()
+parser.add_argument('--server', choices=('a', 'b'), default='a', help='Feedline readout server to use')
+parser.add_argument('--url-a', default='localhost', help='Address of feedline readout server A')
+parser.add_argument('--url-b', default='localhost', help='Address of feedline readout server B')
+cli_args = parser.parse_args()
+
+server = FRSClient(url=cli_args.url_a if cli_args.server == 'a' else cli_args.url_b,
+                   command_port=8888, data_port=8889, status_port=8890)
 # Status listener
 #gsm = StatusListener(b'', server.status_url)
 

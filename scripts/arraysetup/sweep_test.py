@@ -15,8 +15,15 @@ setup_logging('feedlineclient')
 # ctx.linger = 0
 
 
-frsa = FRSClient(url='mkidrfsoc4x2.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
-frsb = FRSClient(url='rfsoc4x2b.physics.ucsb.edu', command_port=8888, data_port=8889, status_port=8890)
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--url-a', default='localhost', help='Address of feedline readout server A')
+parser.add_argument('--url-b', default='localhost', help='Address of feedline readout server B')
+cli_args = parser.parse_args()
+
+frsa = FRSClient(url=cli_args.url_a, command_port=8888, data_port=8889, status_port=8890)
+frsb = FRSClient(url=cli_args.url_b, command_port=8888, data_port=8889, status_port=8890)
 
 large_job_test = False
 send_wave = 'computed'
