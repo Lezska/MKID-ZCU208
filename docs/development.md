@@ -1,6 +1,6 @@
 # 开发进度与使用说明
 
-本文件说明 MKIDGen3 移植到 ZCU208 的进度、各部分脚本的使用方法，以及上板验证的步骤。
+本文件说明 MKIDGen3 移植到 ZCU208 的进度、各部分脚本的使用方法，以及上板验证的步骤。相对上游 RFSoC4x2 版本的具体改动见 [porting-changes.md](porting-changes.md)。
 
 ## 进度总览
 
