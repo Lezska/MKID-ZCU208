@@ -16,4 +16,4 @@ rfdc_test:
 reschan_test:
 	cd $(origin_dir)/tests/reschan_test; vivado -mode batch -nojou -nolog -source ./write_prj.tcl
 gen3_top:
-	cd $(origin_dir); vivado -mode batch -nojou -nolog -source ./create_top_level_prj.tcl
+	cd $(origin_dir); vivado -mode batch -nojou -nolog -source ./create_top_level_prj_zcu208.tcl

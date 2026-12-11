@@ -20,7 +20,7 @@ set script_folder [_tcl::get_script_folder]
 ################################################################
 # Check if script is running in correct Vivado version.
 ################################################################
-# ZCU208 variant of bd/gen3_top.tcl (Vivado 2024.1, PYNQ 3.1.1 base preset): 122.88 MHz PL_CLK on pins B8 (PL_CLK) / B10 (PL_SYSREF).
+# ZCU208 variant of archive/rfsoc4x2/firmware/bd/gen3_top.tcl (Vivado 2024.1, PYNQ 3.1.1 base preset): 122.88 MHz PL_CLK on pins B8 (PL_CLK) / B10 (PL_SYSREF).
 set scripts_vivado_version 2024.1
 set current_vivado_version [version -short]
 

@@ -2,6 +2,8 @@
 
 MazinLab 第三代 MKID 读出系统 [MKIDGen3](https://github.com/MazinLab/MKIDGen3) 在 AMD ZCU208 开发板上的移植版本。FPGA 设计和板端软件针对 RFSoC4x2 开发，本仓库包含为 ZCU208 所做的修改。
 
+开发进度、上板验证步骤和各部分脚本的使用方法见 [docs/development.md](docs/development.md)。
+
 ## 当前状态
 
 | 项目 | 状态 |
@@ -23,9 +25,11 @@ MazinLab 第三代 MKID 读出系统 [MKIDGen3](https://github.com/MazinLab/MKID
 | `firmware/zcu208/gen3_top_zcu208.tcl` | ZCU208 版 Block Design 脚本 |
 | `firmware/create_top_level_prj_zcu208.tcl` | ZCU208 版工程脚本 |
 | `firmware/zcu208/` | 约束文件、辅助脚本、预生成的 bitstream 和硬件描述文件 |
-| `firmware/bd/gen3_top.tcl` | 上游的 RFSoC4x2 版 Block Design 脚本，未改动 |
 | `firmware/blocks/` | 各个 IP 核，其中部分由 Vitis HLS 生成 |
-| `docs/`、`notebooks/`、`tests/` | 上游的文档、实验材料和测试 |
+| `scripts/`、`tests/` | 客户端脚本和测试脚本 |
+| `notebooks/` | 上游的实验材料 |
+| `docs/development.md` | 开发进度和脚本使用说明 |
+| `archive/rfsoc4x2/` | 只适用于 RFSoC4x2 的固件和文档，见其中的说明 |
 
 ## 开发环境
 
