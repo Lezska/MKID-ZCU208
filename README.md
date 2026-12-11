@@ -29,6 +29,7 @@ MazinLab 第三代 MKID 读出系统 [MKIDGen3](https://github.com/MazinLab/MKID
 | `scripts/`、`tests/` | 客户端脚本和测试脚本 |
 | `notebooks/` | 上游的实验材料 |
 | `docs/development.md` | 开发进度和脚本使用说明 |
+| `docs/on-board-guide.md` | 上板操作指南 |
 | `docs/porting-changes.md` | 从 RFSoC4x2 移植到 ZCU208 的改动清单 |
 | `archive/rfsoc4x2/` | 只适用于 RFSoC4x2 的固件和文档，见其中的说明 |
 
